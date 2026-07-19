@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function Nav(){return <nav className="nav"><div className="container nav-inner"><Link className="brand" href="/">A GRAN <span>VOZ</span></Link><div className="nav-links"><Link href="/vision">Visión</Link><Link href="/israel-y-las-naciones">Israel y las Naciones</Link><Link href="/edom">Edom</Link><Link href="/misiones/israel-jordania-2026">Misión</Link><Link href="/participa">Participa</Link><a href="https://producciones.agranvoz.com">Producciones ↗</a></div></div></nav>}

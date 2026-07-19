@@ -1,0 +1,1 @@
+export default function Footer(){return <footer className="footer"><div className="container"><strong>A Gran Voz</strong><p>Una voz que prepara el camino del Señor entre Israel y las naciones.</p><small>© 2026 A Gran Voz. Santiago de Chile.</small></div></footer>}
